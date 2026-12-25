@@ -1,6 +1,6 @@
 # Hi, I'm Ishika Srivastava 👋
 
-**Data Engineer**  
+
 M.Tech in Computer Science & Engineering, **IIT Mandi**
 
 I enjoy building reliable software, data-intensive applications, and practical analytics systems. My interests span backend and full-stack development, distributed data processing, and applied machine learning.
