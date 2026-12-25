@@ -21,22 +21,27 @@ I enjoy building reliable software, data-intensive applications, and practical a
 | [GitHub Profile Analyzer](https://github.com/ishikasri06/github-profile-analyzer) | Dashboard for exploring public GitHub profiles, repository statistics, languages, and activity. | React, Vite, GitHub REST API, Recharts |
 | [Portfolio](https://github.com/ishikasri06/PORTFOLIO) | Personal portfolio featuring experience, selected projects, skills, and contact links. | React, Vite, CSS |
 
-## Tech stack
+## Tech Stack
 
-**Languages**  
-Python · C++ · JavaScript · SQL · Java
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,cpp,java,js,html,css,fastapi&perline=7" alt="Programming languages and web fundamentals" />
+  </a>
+  <br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=flask,react,nodejs,express,mongodb,postgres,supabase&perline=7" alt="Backend, frontend, and database technologies" />
+  </a>
+  <br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=kafka,docker,aws,linux,git,github,vscode&perline=7" alt="Data, cloud, and developer tools" />
+  </a>
+</p>
 
-**Data engineering & analytics**  
-PySpark · Apache Spark · Kafka · Databricks · Snowflake · dbt · Power BI
+**Data Engineering:** SQL · PySpark · Apache Spark · Databricks · Snowflake · dbt · Kafka · Power BI
 
-**Backend & frontend**  
-FastAPI · Node.js · Express · React · REST APIs
+**ML / NLP:** Machine Learning · NLP · Hugging Face · FAISS · LangChain · IndicNLP
 
-**Cloud & developer tools**  
-AWS · Docker · Docker Compose · Git · GitHub · Supabase
-
-**Machine learning**  
-Machine Learning · NLP · Hugging Face · FAISS
+**Additional tools:** Tailwind CSS · REST APIs · Docker Compose
 
 ## Connect with me
 
