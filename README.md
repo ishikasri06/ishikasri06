@@ -5,7 +5,7 @@ M.Tech in Computer Science & Engineering, **IIT Mandi**
 
 I enjoy building reliable software, data-intensive applications, and practical analytics systems. My interests span backend and full-stack development, distributed data processing, and applied machine learning.
 
-- 💼 **Experience:** SDE Intern at Amazon · Data Engineer I at KPI Partners
+- 💼 **Experience:** Data Engineer I at KPI Partners · SDE Intern at Amazon
 - 🎓 **Education:** M.Tech, Computer Science & Engineering — IIT Mandi
 - 🔭 **Interested in:** Data Engineering, distributed systems, backend engineering, and applied AI/ML
 - 🌱 **Currently working with:** Python, SQL, PySpark, Snowflake, dbt, and cloud data platforms
